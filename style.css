@@ -1,0 +1,398 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f7ff;
+  color: #222;
+}
+
+
+.hero,
+.connect,
+.testimonial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.features,
+.stats,
+.case-cards,
+.tool-cards,
+.logos {
+  display: flex;
+}
+
+
+.navbar {
+  background: #243c8f;
+  color: #fff;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+
+.hero {
+  background: #243c8f;
+  color: #fff;
+  padding: 70px 8%;
+}
+
+.hero-left {
+  max-width: 45%;
+}
+
+.badge {
+  background: #3b5cff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.hero-left h1 {
+  font-size: 42px;
+  margin: 18px 0;
+}
+
+.hero-left p {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+
+.btn {
+  background: #f4a640;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 30px;
+}
+
+
+.image-box {
+  position: relative;
+  background: #1d2f6f;
+  padding: 18px;
+  border-radius: 20px;
+}
+
+.image-box img {
+  width: 280px;
+  border-radius: 15px;
+}
+
+.chart-icon {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #6b5cff;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+
+.features {
+  background: #fff;
+  padding: 40px 8%;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.feature {
+  width: 30%;
+}
+
+.icon {
+  width: 45px;
+  height: 45px;
+  margin: auto;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.purple { background: #7b6cff; }
+.green { background: #4cc38a; }
+.blue { background: #3c8cff; }
+
+.feature h4 {
+  margin: 12px 0 6px;
+}
+
+.feature p {
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+
+.tools {
+  padding: 60px 8%;
+}
+
+.tools h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tool-cards {
+  gap: 20px;
+}
+
+.tool {
+  flex: 1;
+  padding: 35px;
+  border-radius: 16px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.tool .avatar {
+  width: 36px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+
+.video-strip {
+  background: #243c8f;
+  color: #fff;
+  padding: 40px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.video-strip p {
+  max-width: 70%;
+  font-size: 14px;
+}
+
+.play-btn {
+  width: 50px;
+  height: 50px;
+  background: #fff;
+  color: #243c8f;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+
+.connect {
+  background: #fff;
+  padding: 70px 10%;
+  gap: 50px;
+}
+
+.connect-img img {
+  width: 320px;
+}
+
+.label {
+  color: #f4a640;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.connect-text h2 {
+  margin: 12px 0 18px;
+  font-size: 32px;
+}
+
+.connect-text ul {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.connect-text ul li {
+  margin-bottom: 10px;
+  font-size: 14px;
+  padding-left: 18px;
+  position: relative;
+}
+
+.connect-text ul li::before {
+  content: "•";
+  color: #3c8cff;
+  position: absolute;
+  left: 0;
+}
+
+
+.stats {
+  background: #243c8f;
+  color: #fff;
+  padding: 50px 10%;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 28px;
+}
+
+.stat p {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+
+.cases {
+  padding: 80px 10%;
+  background: #fff;
+}
+
+.cases h2 {
+  margin-bottom: 40px;
+}
+
+.case-cards {
+  gap: 20px;
+}
+
+.case {
+  flex: 1;
+  background: #eef2ff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.case img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.case span {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.case h4 {
+  padding-bottom: 15px;
+}
+
+
+.testimonial {
+  padding: 90px 10%;
+  background: #fff;
+}
+
+.quote {
+  width: 50%;
+  text-align: left;
+}
+
+.quote p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.quote h4 {
+  font-size: 14px;
+}
+
+.dots span {
+  width: 8px;
+  height: 8px;
+  background: #f4a640;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.person img {
+  width: 220px;
+  border-radius: 12px;
+}
+
+
+.clients {
+  padding: 80px 10%;
+  background: #fff;
+}
+
+.clients p {
+  font-size: 13px;
+  color: #999;
+}
+
+.clients h3 {
+  margin: 20px 0 30px;
+}
+
+.logos {
+  justify-content: center;
+  gap: 25px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+
+.blog {
+  padding: 70px 10%;
+  background: #fff;
+}
+
+.blog p {
+  color: #999;
+}
+
+.blog h2 {
+  margin-top: 10px;
+}
+
+
+@media (max-width: 900px) {
+  .hero,
+  .connect,
+  .testimonial,
+  .features,
+  .tool-cards,
+  .stats,
+  .case-cards,
+  .logos {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-left,
+  .quote {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .feature {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .video-strip {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
